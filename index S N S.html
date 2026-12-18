@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabr & Safar — Premium Umrah, Hajj & Corporate Travel Services</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        :root {
+            --primary: #062b1a;
+            --primary-light: #0a3d22;
+            --primary-dark: #03170e;
+            --gold: #c9a24b;
+            --gold-light: #e6c566;
+            --gold-dark: #9a782a;
+            --bg: #fdf7e8;
+            --text: #1d2a22;
+            --text-light: #556059;
+            --white: #ffffff;
+            --shadow-sm: 0 4px 20px rgba(10, 61, 34, 0.08);
+            --shadow-md: 0 10px 30px rgba(10, 61, 34, 0.15);
+            --shadow-lg: 0 20px 50px rgba(10, 61, 34, 0.25);
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Noto Sans Bengali', 'Noto Naskh Arabic', 'Noto Sans Devanagari', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* Top Bar & Header */
+        .top-bar {
+            background: var(--primary-dark);
+            color: var(--gold-light);
+            font-size: 0.85rem;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(201, 162, 75, 0.2);
+        }
+
+        .top-bar-content {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header {
+            position: fixed;
+            top: 37px;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(6, 43, 26, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            color: var(--white);
+            padding: 15px 0;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 2px solid var(--gold);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            top: 0;
+            padding: 12px 0;
+            background: rgba(3, 23, 14, 0.98);
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-dark);
+            font-weight: 800;
+            font-size: 1.2rem;
+            box-shadow: 0 0 15px rgba(201, 162, 75, 0.4);
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .lang-switcher select {
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            border: 1px solid var(--gold);
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: 500;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .lang-switcher select option {
+            background: var(--primary);
+            color: white;
+        }
+
+        .lang-switcher select:hover {
+            background: rgba(201, 162, 75, 0.2);
+        }
+
+        /* Hero Section with Parallax & Motion Graphics Feel */
+        .hero {
+            min-height: 95vh;
+            background: linear-gradient(135deg, rgba(3, 23, 14, 0.85), rgba(10, 61, 34, 0.75)), url('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 120px 20px 80px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(3, 23, 14, 0.6) 100%);
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            background: rgba(201, 162, 75, 0.15);
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 6.5vw, 5rem);
+            margin-bottom: 25px;
+            line-height: 1.15;
+            max-width: 1000px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 750px;
+            margin-bottom: 40px;
+            color: #f1ead4;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 36px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            color: var(--primary-dark);
+            box-shadow: 0 10px 25px rgba(201, 162, 75, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(201, 162, 75, 0.5);
+            background: linear-gradient(135deg, var(--white), var(--gold-light));
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(201, 162, 75, 0.6);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-outline:hover {
+            background: var(--gold);
+            color: var(--primary-dark);
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: clamp(2.2rem, 4vw, 3rem);
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            max-width: 650px;
+            margin: 20px auto 0;
+            font-size: 1.1rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(201, 162, 75, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--gold);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 25px;
+            display: inline-block;
+            background: rgba(201, 162, 75, 0.1);
+            width: 75px;
+            height: 75px;
+            line-height: 75px;
+            text-align: center;
+            border-radius: 16px;
+        }
+
+        .service-card h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Packages Section */
+        .packages-section {
+            background: linear-gradient(180deg, var(--bg) 0%, rgba(201, 162, 75, 0.08) 100%);
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 35px;
+        }
+
+        .package-card {
+            background: var(--white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid rgba(201, 162, 75, 0.3);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .package-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .package-header {
+            padding: 40px 30px;
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+        }
+
+        .package-header.royal {
+            background: linear-gradient(135deg, #03170e, #0a3d22);
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .package-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gold);
+            color: var(--primary-dark);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .package-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+
+        .package-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .package-price span {
+            font-size: 1.1rem;
+            font-weight: 400;
+            font-family: 'Montserrat', sans-serif;
+            opacity: 0.9;
+        }
+
+        .package-body {
+            padding: 40px 30px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .package-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
+        .package-features li::before {
+            content: "✓";
+            color: var(--gold-dark);
+            font-weight: 800;
+            background: rgba(201, 162, 75, 0.2);
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .unavailable {
+            opacity: 0.85;
+            filter: grayscale(0.15);
+        }
+
+        .unavailable-banner {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-12deg);
+            background: linear-gradient(135deg, #d32f2f, #b71c1c);
+            color: white;
+            padding: 14px 28px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(211, 47, 47, 0.4);
+            z-index: 10;
+            letter-spacing: 1px;
+            text-align: center;
+            border: 2px dashed #ffcdd2;
+        }
+
+        /* Corporate & Meetings */
+        .extra-section {
+            background: var(--primary);
+            color: var(--white);
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .extra-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: rgba(201, 162, 75, 0.05);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .extra-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 900px) {
+            .extra-grid { grid-template-columns: 1fr; }
+        }
+
+        .extra-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(10px);
+            padding: 50px 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(201, 162, 75, 0.3);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .extra-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .extra-card h2 {
+            font-size: 2rem;
+            color: var(--gold-light);
+            margin-bottom: 20px;
+        }
+
+        .extra-card p {
+            color: #e0e0e0;
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+        }
+
+        /* Team Section - Strict matching with file names */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(201, 162, 75, 0.2);
+            text-align: center;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--gold);
+        }
+
+        .team-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            height: 380px;
+        }
+
+        .team-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: var(--transition);
+        }
+
+        .team-card:hover .team-img {
+            transform: scale(1.05);
+        }
+
+        .team-info {
+            padding: 30px 25px;
+        }
+
+        .team-info h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .team-info p {
+            color: var(--gold-dark);
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .team-email {
+            font-size: 0.88rem;
+            color: var(--text-light);
+            background: var(--bg);
+            padding: 8px 15px;
+            border-radius: 8px;
+            display: inline-block;
+            word-break: break-all;
+            border: 1px solid rgba(201, 162, 75, 0.2);
+        }
+
+        /* Promo Campaign Section */
+        .promo-section {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            padding: 90px 0;
+            text-align: center;
+            color: var(--primary-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .promo-content {
+            max-width: 750px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .promo-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .promo-section p {
+            font-size: 1.15rem;
+            margin-bottom: 35px;
+            color: #2b1c00;
+        }
+
+        .promo-box {
+            background: var(--white);
+            padding: 15px;
+            border-radius: 60px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            gap: 15px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            border: 2px solid rgba(255,255,255,0.8);
+        }
+
+        .promo-box input {
+            flex: 1;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 1rem;
+            outline: none;
+            background: #fdf7e8;
+        }
+
+        .fb-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #1877f2;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(24, 119, 242, 0.3);
+        }
+
+        .fb-link:hover {
+            background: #145dbf;
+            transform: translateY(-2px);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1.2fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+
+        .contact-info-card {
+            background: var(--bg);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(201, 162, 75, 0.2);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-channel {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(201, 162, 75, 0.2);
+        }
+
+        .contact-channel:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .contact-channel h4 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .phone-link {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--gold-dark);
+            display: inline-block;
+            direction: ltr;
+        }
+
+        .phone-link:hover {
+            color: var(--primary);
+        }
+
+        form {
+            background: var(--bg);
+            padding: 50px 40px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(201, 162, 75, 0.2);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid rgba(201, 162, 75, 0.3);
+            border-radius: 12px;
+            font-family: inherit;
+            background: var(--white);
+            color: var(--text);
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(10, 61, 34, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 60px 0 30px;
+            border-top: 4px solid var(--gold);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-text {
+            color: #a3b1a8;
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(201, 162, 75, 0.1);
+            border: 1px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: #718077;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 25px;
+        }
+
+        /* Floating WhatsApp Button with Pulse Animation */
+        .floating-wa {
+            position: fixed;
+            bottom: 35px;
+            right: 35px;
+            background: #25d366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 34px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            animation: pulse-wa 2s infinite;
+        }
+
+        @keyframes pulse-wa {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.08); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .hero h1 { font-size: 2.3rem; }
+            .top-bar-content { justify-content: center; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar with Direct Customer Service Lines -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div>📞 <strong>Arabic / Urdu / Hindi:</strong> +966 55 231 4122</div>
+            <div>📞 <strong>Bangla / Urdu / Hindi:</strong> +966 55 161 6384</div>
+            <div>📞 <strong>English / Bangla:</strong> +966 55 451 9414</div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <div class="logo-wrapper">
+                <div class="logo-icon">S&S</div>
+                <a href="#" class="logo">Sabr & Safar <span style="font-size: 0.75em;" dir="rtl">صبر وسفر</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#services" data-key="nav-services">Services</a></li>
+                    <li><a href="#packages" data-key="nav-packages">Packages</a></li>
+                    <li><a href="#corporate" data-key="nav-corporate">Corporate</a></li>
+                    <li><a href="#team" data-key="nav-team">Our Team</a></li>
+                    <li><a href="#contact" data-key="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <select id="lang-select" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="bn">বাংলা</option>
+                    <option value="ar">العربية</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="tr">Türkçe</option>
+                    <option value="ur">اردو</option>
+                    <option value="ms">Malaysia</option>
+                    <option value="id">Indonesia</option>
+                    <option value="uz">Uzbekistan</option>
+                    <option value="ph">Philippines</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-badge" data-key="hero-badge">Verified Umrah & Hajj Agency</div>
+        <h1 data-key="hero-title">Your Sacred Journey, <span>Our Divine Responsibility</span></h1>
+        <p data-key="hero-desc">Experience an enlightened, seamless pilgrimage with Makkah and Madina's top-tier local experts. We manage everything from VIP accommodations to sacred ziarahs.</p>
+        <div class="hero-btns">
+            <a href="#packages" class="btn btn-gold" data-key="hero-btn-pkg">Explore Packages</a>
+            <a href="#contact" class="btn btn-outline" data-key="hero-btn-contact">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="serv-main-title">Our Comprehensive Services</h2>
+                <p data-key="serv-main-desc">Everything an elite Umrah company or travel agency provides, executed to perfection.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">🏨</div>
+                    <h4 data-key="s1-title">Luxury Hotel Booking</h4>
+                    <p data-key="s1-desc">Closest 5-star & 4-star properties directly facing the Haram in Makkah & Masjid Nabawi in Madina.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">🛂</div>
+                    <h4 data-key="s2-title">Express Visa Assistance</h4>
+                    <p data-key="s2-desc">Instant Umrah & tourist visa processing with guaranteed compliance and documentation support.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">🚐</div>
+                    <h4 data-key="s3-title">VIP Transportation</h4>
+                    <p data-key="s3-desc">Comfortable private GMCs, modern buses, and airport transfers between Jeddah, Makkah, and Madina.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">🍽️</div>
+                    <h4 data-key="s4-title">Hygienic Catering</h4>
+                    <p data-key="s4-desc">Authentic multi-cuisine full board meals tailored to pilgrim preferences throughout your stay.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="pack-main-title">Makkah & Madina Packages</h2>
+                <p data-key="pack-main-desc">Exquisite tier-based packages designed for your spiritual comfort and peace of mind.</p>
+            </div>
+            <div class="packages-grid">
+
+                <!-- 5000 SAR Package (Unavailable in Ramadan) -->
+                <div class="package-card unavailable" data-aos="fade-up" data-aos-delay="100">
+                    <div class="unavailable-banner" data-key="unavail-banner">CURRENTLY UNAVAILABLE DURING UPCOMING RAMADAN</div>
+                    <div class="package-badge" data-key="badge-eco">Economy</div>
+                    <div class="package-header">
+                        <h3 data-key="p1-title">Economy Saver</h3>
+                        <div class="package-price">5,000 <span>SAR</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li data-key="p1-f1"><b>Makkah:</b> 600m comfortable hotel stay</li>
+                            <li data-key="p1-f2"><b>Madina:</b> 300m from Masjid Nabawi</li>
+                            <li data-key="p1-f3">Standard Visa & Documentation</li>
+                            <li data-key="p1-f4">Group Bus Transfer & Ziarah</li>
+                            <li data-key="p1-f5">Full Board Meals included</li>
+                        </ul>
+                        <button class="btn btn-gold" style="width: 100%; opacity: 0.6; cursor: not-allowed;" disabled data-key="btn-unavail">Unavailable in Ramadan</button>
+                    </div>
+                </div>
+
+                <!-- 10000 SAR Package -->
+                <div class="package-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-badge" data-key="badge-gold">Popular</div>
+                    <div class="package-header">
+                        <h3 data-key="p2-title">Premium Gold</h3>
+                        <div class="package-price">10,000 <span>SAR</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li data-key="p2-f1"><b>Makkah:</b> 5-Star Hotel with Haram view</li>
+                            <li data-key="p2-f2"><b>Madina:</b> Front row luxury hotel (0m)</li>
+                            <li data-key="p2-f3">Express Visa Processing</li>
+                            <li data-key="p2-f4">Private Car Airport Transfers</li>
+                            <li data-key="p2-f5">Daily International Buffet Dining</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-gold" style="width: 100%;" data-key="btn-book">Book Package</a>
+                    </div>
+                </div>
+
+                <!-- 15000 SAR Package -->
+                <div class="package-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-badge" style="background: var(--primary); color: var(--gold);" data-key="badge-vip">VIP Royal</div>
+                    <div class="package-header royal">
+                        <h3 data-key="p3-title">Royal Platinum</h3>
+                        <div class="package-price">15,000 <span>SAR</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li data-key="p3-f1"><b>Makkah:</b> Fairmont/Clock Tower Royal Suite</li>
+                            <li data-key="p3-f2"><b>Madina:</b> Oberoi Luxury Executive Room</li>
+                            <li data-key="p3-f3">VIP Concierge & Personal Guide 24/7</li>
+                            <li data-key="p3-f4">Luxury GMC / Sedan Private Fleet</li>
+                            <li data-key="p3-f5">Exclusive Extended Ziarah Tours</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-gold" style="width: 100%;" data-key="btn-book">Book Package</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Umrah & Gathering Places -->
+    <section class="extra-section" id="corporate">
+        <div class="container">
+            <div class="extra-grid">
+                <div class="extra-card" data-aos="fade-right">
+                    <h2 data-key="corp-head">Corporate Umrah Packages</h2>
+                    <p data-key="corp-text">We cater to corporate companies, organizations, and employee incentive groups with fully customized, scalable, and negotiable Umrah packages. Professional coordination for large teams.</p>
+                    <a href="#contact" class="btn btn-gold" data-key="corp-btn">Request Corporate Quote</a>
+                </div>
+                <div class="extra-card" data-aos="fade-left">
+                    <h2 data-key="gather-head">Gathering Places & Conferences</h2>
+                    <p data-key="gather-text">Besides spiritual journeys, we provide dedicated professional meeting venues, conference halls, and private gathering places for Hajjis, corporate groups, and special occasions in both Makkah and Madina.</p>
+                    <a href="#contact" class="btn btn-gold" data-key="gather-btn">Book Meeting Space</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Team Section (Using Exact Image Names per Request) -->
+    <section id="team">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="team-main-title">Our Executive Leadership</h2>
+                <p data-key="team-main-desc">Meet the trusted professionals guiding Sabr & Safar towards excellence.</p>
+            </div>
+            <div class="team-grid">
+
+                <!-- Chief Operating Officer - Mustafizur Rahman (White Cap) -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-img-wrapper">
+                        <img src="https://raw.githubusercontent.com/Hajis/images/main/mustafizur.jpg" alt="Mustafizur Rahman" class="team-img" onerror="this.src='https://raw.githubusercontent.com/Hajis/images/main/2.png';">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mustafizur Rahman</h3>
+                        <p data-key="role-coo">Chief Operating Officer (COO)</p>
+                        <div class="team-email">mustafizur.rahman.saburandsafar@gmail.com</div>
+                    </div>
+                </div>
+
+                <!-- Chief Finance Officer - Mohammad Asifur Rahman (White Saudi Looking Guy) -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-img-wrapper">
+                        <img src="https://raw.githubusercontent.com/Hajis/images/main/asifur.jpg" alt="Mohammad Asifur Rahman" class="team-img" onerror="this.src='https://raw.githubusercontent.com/Hajis/images/main/3.png';">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mohammad Asifur Rahman</h3>
+                        <p data-key="role-cfo">Chief Finance Officer (CFO)</p>
+                        <div class="team-email">asif.rahman.saburandsafar@gmail.com</div>
+                    </div>
+                </div>
+
+                <!-- Director General - Golam Morshed (Coat Wearing Guy) -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-img-wrapper">
+                        <img src="https://raw.githubusercontent.com/Hajis/images/main/morshed.jpg" alt="Golam Morshed" class="team-img" onerror="this.src='https://raw.githubusercontent.com/Hajis/images/main/1.png';">
+                    </div>
+                    <div class="team-info">
+                        <h3>Golam Morshed</h3>
+                        <p data-key="role-dg">Director General (DG)</p>
+                        <div class="team-email">golam.morshed.saburandsafar@gmail.com</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Code & Campaign Section -->
+    <section class="promo-section" id="campaign">
+        <div class="container">
+            <div class="promo-content" data-aos="zoom-in">
+                <h2 data-key="promo-head">Facebook Campaign & Promo Codes</h2>
+                <p data-key="promo-desc">Participate in our exclusive Facebook campaigns! Selective winners will receive verified promo codes for special discounts on Umrah packages.</p>
+                <div class="promo-box">
+                    <input type="text" id="promo-code-input" placeholder="Enter your campaign promo code">
+                    <button class="btn btn-gold" id="apply-promo-btn" data-key="promo-apply">Redeem</button>
+                </div>
+                <a href="https://facebook.com" target="_blank" class="fb-link">
+                    <span>🌐</span> <span data-key="fb-btn-text">Visit our Facebook Page for Campaigns</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="contact-main-title">Direct Customer Support</h2>
+                <p data-key="contact-main-desc">Connect directly with our multilingual support executives or send us your inquiry.</p>
+            </div>
+            <div class="contact-grid">
+
+                <div class="contact-info-card" data-aos="fade-right">
+                    <div class="contact-channel">
+                        <h4 data-key="c1-title">🗣️ Arabic, Urdu & Hindi Line</h4>
+                        <a href="tel:+966552314122" class="phone-link">+966 55 231 4122</a>
+                    </div>
+                    <div class="contact-channel">
+                        <h4 data-key="c2-title">🗣️ Bangla, Urdu & Hindi Line</h4>
+                        <a href="tel:+966551616384" class="phone-link">+966 55 161 6384</a>
+                    </div>
+                    <div class="contact-channel">
+                        <h4 data-key="c3-title">🗣️ English & Bangla Line</h4>
+                        <a href="tel:+966554519414" class="phone-link">+966 55 451 9414</a>
+                    </div>
+                    <div class="contact-channel">
+                        <h4 data-key="c4-title">✉️ Official Company Email</h4>
+                        <a href="mailto:info.saburandsafar@gmail.com" style="color: var(--primary); font-weight: 700;">info.saburandsafar@gmail.com</a>
+                    </div>
+                </div>
+
+                <form id="enquiry-form" data-aos="fade-left">
+                    <div class="form-group">
+                        <label data-key="form-name">Your Full Name</label>
+                        <input type="text" id="fname" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label data-key="form-phone">Phone / WhatsApp Number</label>
+                        <input type="tel" id="fphone" required placeholder="+966 5X XXX XXXX">
+                    </div>
+                    <div class="form-group">
+                        <label data-key="form-pkg">Selected Service / Package</label>
+                        <select id="fservice">
+                            <option value="10000 SAR Premium Gold">10,000 SAR Premium Gold Package</option>
+                            <option value="15000 SAR Royal Platinum">15,000 SAR Royal Platinum Package</option>
+                            <option value="Corporate Umrah">Corporate Umrah Package (Negotiable)</option>
+                            <option value="Gathering & Meetings">Gathering / Meeting / Conference Space</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-key="form-msg">Travel Details & Message</label>
+                        <textarea id="fmsg" rows="4" placeholder="Tell us your preferred dates, number of people, and specific requirements"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%;" data-key="form-submit">Send via WhatsApp</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Sabr & Safar <span dir="rtl">صبر وسفر</span></div>
+            <p class="footer-text" data-key="footer-desc">Your trusted companion for sacred journeys, corporate Umrah excellence, and peaceful spiritual retreats in Makkah and Madina.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">FB</a>
+                <a href="#" class="social-link">IG</a>
+                <a href="#" class="social-link">TW</a>
+                <a href="#" class="social-link">YT</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Sabr & Safar (صبر وسفر). All Rights Reserved. Designed for Pilgrims worldwide.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966554519414?text=Assalamu%20Alaikum%20—%20I%20would%20like%20to%20know%20more%20about%20Sabr%20%26%20Safar%20packages." class="floating-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        💬
+    </a>
+
+    <!-- AOS Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Sticky Header Effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Translations for 10 languages
+        const translations = {
+            en: {
+                "nav-services": "Services",
+                "nav-packages": "Packages",
+                "nav-corporate": "Corporate",
+                "nav-team": "Our Team",
+                "nav-contact": "Contact",
+                "hero-badge": "Verified Umrah & Hajj Agency",
+                "hero-title": "Your Sacred Journey,",
+                "hero-desc": "Experience an enlightened, seamless pilgrimage with Makkah and Madina's top-tier local experts. We manage everything from VIP accommodations to sacred ziarahs.",
+                "hero-btn-pkg": "Explore Packages",
+                "hero-btn-contact": "Get in Touch",
+                "serv-main-title": "Our Comprehensive Services",
+                "serv-main-desc": "Everything an elite Umrah company or travel agency provides, executed to perfection.",
+                "s1-title": "Luxury Hotel Booking",
+                "s1-desc": "Closest 5-star & 4-star properties directly facing the Haram in Makkah & Masjid Nabawi in Madina.",
+                "s2-title": "Express Visa Assistance",
+                "s2-desc": "Instant Umrah & tourist visa processing with guaranteed compliance and documentation support.",
+                "s3-title": "VIP Transportation",
+                "s3-desc": "Comfortable private GMCs, modern buses, and airport transfers between Jeddah, Makkah, and Madina.",
+                "s4-title": "Hygienic Catering",
+                "s4-desc": "Authentic multi-cuisine full board meals tailored to pilgrim preferences throughout your stay.",
+                "pack-main-title": "Makkah & Madina Packages",
+                "pack-main-desc": "Exquisite tier-based packages designed for your spiritual comfort and peace of mind.",
+                "unavail-banner": "CURRENTLY UNAVAILABLE DURING UPCOMING RAMADAN",
+                "badge-eco": "Economy",
+                "p1-title": "Economy Saver",
+                "p1-f1": "Makkah: 600m comfortable hotel stay",
+                "p1-f2": "Madina: 300m from Masjid Nabawi",
+                "p1-f3": "Standard Visa & Documentation",
+                "p1-f4": "Group Bus Transfer & Ziarah",
+                "p1-f5": "Full Board Meals included",
+                "btn-unavail": "Unavailable in Ramadan",
+                "badge-gold": "Popular",
+                "p2-title": "Premium Gold",
+                "p2-f1": "Makkah: 5-Star Hotel with Haram view",
+                "p2-f2": "Madina: Front row luxury hotel (0m)",
+                "p2-f3": "Express Visa Processing",
+                "p2-f4": "Private Car Airport Transfers",
+                "p2-f5": "Daily International Buffet Dining",
+                "badge-vip": "VIP Royal",
+                "p3-title": "Royal Platinum",
+                "p3-f1": "Makkah: Fairmont/Clock Tower Royal Suite",
+                "p3-f2": "Madina: Oberoi Luxury Executive Room",
+                "p3-f3": "VIP Concierge & Personal Guide 24/7",
+                "p3-f4": "Luxury GMC / Sedan Private Fleet",
+                "p3-f5": "Exclusive Extended Ziarah Tours",
+                "btn-book": "Book Package",
+                "corp-head": "Corporate Umrah Packages",
+                "corp-text": "We cater to corporate companies, organizations, and employee incentive groups with fully customized, scalable, and negotiable Umrah packages. Professional coordination for large teams.",
+                "corp-btn": "Request Corporate Quote",
+                "gather-head": "Gathering Places & Conferences",
+                "gather-text": "Besides spiritual journeys, we provide dedicated professional meeting venues, conference halls, and private gathering places for Hajjis, corporate groups, and special occasions in both Makkah and Madina.",
+                "gather-btn": "Book Meeting Space",
+                "team-main-title": "Our Executive Leadership",
+                "team-main-desc": "Meet the trusted professionals guiding Sabr & Safar towards excellence.",
+                "role-coo": "Chief Operating Officer (COO)",
+                "role-cfo": "Chief Finance Officer (CFO)",
+                "role-dg": "Director General (DG)",
+                "promo-head": "Facebook Campaign & Promo Codes",
+                "promo-desc": "Participate in our exclusive Facebook campaigns! Selective winners will receive verified promo codes for special discounts on Umrah packages.",
+                "promo-apply": "Redeem",
+                "fb-btn-text": "Visit our Facebook Page for Campaigns",
+                "contact-main-title": "Direct Customer Support",
+                "contact-main-desc": "Connect directly with our multilingual support executives or send us your inquiry.",
+                "c1-title": "🗣️ Arabic, Urdu & Hindi Line",
+                "c2-title": "🗣️ Bangla, Urdu & Hindi Line",
+                "c3-title": "🗣️ English & Bangla Line",
+                "c4-title": "✉️ Official Company Email",
+                "form-name": "Your Full Name",
+                "form-phone": "Phone / WhatsApp Number",
+                "form-pkg": "Selected Service / Package",
+                "form-msg": "Travel Details & Message",
+                "form-submit": "Send via WhatsApp",
+                "footer-desc": "Your trusted companion for sacred journeys, corporate Umrah excellence, and peaceful spiritual retreats in Makkah and Madina."
+            },
+            bn: {
+                "nav-services": "সেবা",
+                "nav-packages": "প্যাকেজ",
+                "nav-corporate": "কর্পোরেট",
+                "nav-team": "আমাদের টিম",
+                "nav-contact": "যোগাযোগ",
+                "hero-badge": "যাচাইকৃত ওমরাহ ও হজ এজেন্সি",
+                "hero-title": "আপনার পবিত্র সফর,",
+                "hero-desc": "মক্কা ও মদিনার শীর্ষস্থানীয় স্থানীয় বিশেষজ্ঞদের সাথে একটি আলোকিত, নির্বিঘ্ন ওমরাহ ও হজ পালন করুন।",
+                "hero-btn-pkg": "প্যাকেজ দেখুন",
+                "hero-btn-contact": "যোগাযোগ করুন",
+                "serv-main-title": "আমাদের সেবাসমূহ",
+                "serv-main-desc": "একটি শীর্ষস্থানীয় ওমরাহ কোম্পানি বা ট্রাভেল এজেন্সি যা প্রদান করে থাকে।",
+                "s1-title": "লাক্সারি হোটেল বুকিং",
+                "s1-desc": "মক্কা ও মদিনায় হারামের নিকটবর্তী ৫-তারকা এবং ৪-তারকা হোটেল।",
+                "s2-title": "দ্রুত ভিসা সহায়তা",
+                "s2-desc": "নিশ্চিত কমপ্লায়েন্সসহ দ্রুত ওমরাহ ও ট্যুরিস্ট ভিসা প্রসেসিং।",
+                "s3-title": "ভিআইপি যাতায়াত",
+                "s3-desc": "জেদ্দা, মক্কা ও মদিনার মধ্যে আরামদায়ক প্রাইভেট জিপ এবং বাস ট্রান্সফার।",
+                "s4-title": "স্বাস্থ্যসম্মত ক্যাটারিং",
+                "s4-desc": "হাজীদের পছন্দ অনুযায়ী সুস্বাদু এবং স্বাস্থ্যকর খাবার।",
+                "pack-main-title": "মক্কা ও মদিনা প্যাকেজ",
+                "pack-main-desc": "আপনার আধ্যাত্মিক আরামের জন্য নিখুঁতভাবে তৈরি প্যাকেজ।",
+                "unavail-banner": "আসন্ন রমজানে বর্তমানে অনুপলব্ধ",
+                "badge-eco": "ইকোনমি",
+                "p1-title": "ইকোনমি সেভার",
+                "p1-f1": "মক্কা: ৬০০ মিটারে আরামদায়ক হোটেল",
+                "p1-f2": "মদিনা: মসজিদে নববীর ৩০০ মিটার দূরে",
+                "p1-f3": "স্ট্যান্ডার্ড ভিসা ও ডকুমেন্টস",
+                "p1-f4": "গ্রুপ বাস ট্রান্সফার ও জিয়ারাহ",
+                "p1-f5": "খাবার অন্তর্ভুক্ত",
+                "btn-unavailable": "রমজানে অনুপলব্ধ",
+                "badge-gold": "জনপ্রিয়",
+                "p2-title": "প্রিমিয়াম গোল্ড",
+                "p2-f1": "মক্কা: হারাম ভিউ ৫-স্টার হোটেল",
+                "p2-f2": "মদিনা: সামনের সারির হোটেল (০মি)",
+                "p2-f3": "এক্সপ্রেস ভিসা প্রসেসিং",
+                "p2-f4": "প্রাইভেট কার এয়ারপোর্ট ট্রান্সফার",
+                "p2-f5": "প্রতিদিন আন্তর্জাতিক বুফে ডাইনিং",
+                "badge-vip": "ভিআইপি রয়্যাল",
+                "p3-title": "রয়্যাল প্লাটিনাম",
+                "p3-f1": "মক্কা: ফেয়ারমন্ট ক্লক টাওয়ার রয়্যাল স্যুট",
+                "p3-f2": "মদিনা: ওবেরয় লাক্সারি এক্সিকিউটিভ রুম",
+                "p3-f3": "২৪/৭ ভিআইপি কনসিয়ার্জ সেবা",
+                "p3-f4": "লাক্সারি জিপ / সেডান ট্রান্সফার",
+                "p3-f5": "এক্সক্লুসিভ প্রাইভেট জিয়ারাহ ট্যুর",
+                "btn-book": "বুক করুন",
+                "corp-head": "কর্পোরেট ওমরাহ প্যাকেজ",
+                "corp-text": "কোম্পানি এবং প্রতিষ্ঠানের জন্য কাস্টমাইজড ও আলোচনা সাপেক্ষে ওমরাহ প্যাকেজ।",
+                "corp-btn": "কর্পোরেট কোট চান",
+                "gather-head": "একত্রিত হওয়ার স্থান ও কনফারেন্স",
+                "gather-text": "মক্কা ও মদিনায় হাজীদের জন্য মিটিং ভেন্যু ও কনফারেন্স হলের ব্যবস্থা।",
+                "gather-btn": "মিটিং স্পেস বুক করুন",
+                "team-main-title": "আমাদের এক্সিকিউটিভ নেতৃত্ব",
+                "team-main-desc": "যারা সবর ও সফরকে সফল করে তুলছেন।",
+                "role-coo": "চিফ অপারেটিং অফিসার (সিওও)",
+                "role-cfo": "চিফ ফিন্যান্স অফিসার (সিএফও)",
+                "role-dg": "ডিরেক্টর জেনারেল (ডিজি)",
+                "promo-head": "ফেসবুক ক্যাম্পেইন ও প্রোমো কোড",
+                "promo-desc": "আমাদের ফেসবুক ক্যাম্পেইনে অংশগ্রহণ করুন এবং বিশেষ ডিসকাউন্ট পান।",
+                "promo-apply": "প্রয়োগ করুন",
+                "fb-btn-text": "ক্যাম্পেইনের জন্য ফেসবুক পেজ দেখুন",
+                "contact-main-title": "সরাসরি কাস্টমার সাপোর্ট",
+                "contact-main-desc": "আমাদের বহুভাষিক সাপোর্ট টিমের সাথে যোগাযোগ করুন।",
+                "c1-title": "🗣️ আরবি, উর্দু ও হিন্দি লাইন",
+                "c2-title": "🗣️ বাংলা, উর্দু ও হিন্দি লাইন",
+                "c3-title": "🗣️ ইংরেজি ও বাংলা লাইন",
+                "c4-title": "✉️ অফিশিয়াল কোম্পানির ইমেইল",
+                v: "আপনার পুরো নাম",
+                "form-name": "আপনার পুরো নাম",
+                "form-phone": "ফোন / হোয়াটসঅ্যাপ নম্বর",
+                "form-pkg": "নির্বাচিত সেবা / প্যাকেজ",
+                "form-msg": "ভ্রমণের বিবরণ ও বার্তা",
+                "form-submit": "হোয়াটসঅ্যাপে পাঠান",
+                "footer-desc": "মক্কা ও মদিনায় আপনার পবিত্র সফরের বিশ্বস্ত সঙ্গী।"
+            },
+            ar: {
+                "nav-services": "الخدمات",
+                "nav-packages": "الباقات",
+                "nav-corporate": "للشركات",
+                "nav-team": "فريقنا",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "وكالة معتمدة للعمرة والحج",
+                "hero-title": "رحلتك المقدسة،",
+                "hero-desc": "عش تجربة عمرة وحج مباركة وميسرة مع نخبة خبراء مكة والمدينة. ندير كل تفاصيل رحلتك باحترافية تامة.",
+                "hero-btn-pkg": "استكشف الباقات",
+                "hero-btn-contact": "تواصل معنا",
+                "serv-main-title": "خدماتنا الشاملة",
+                "serv-main-desc": "كل ما تقدمه كبرى شركات العمرة ووكالات السفر بمعايير عالمية.",
+                "s1-title": "حجز الفنادق الفاخرة",
+                "s1-desc": "أقرب الفنادق المطلة مباشرة على الحرم في مكة والمسجد النبوي في المدينة.",
+                "s2-title": "المساعدة السريعة في التأشيرات",
+                "s2-desc": "إصدار تأشيرات العمرة والسياحة بسرعة وضمان كامل للاشتراطات.",
+                "s3-title": "نقل VIP",
+                "s3-desc": "سيارات دفع رباعي فاخرة وحافلات حديثة للتنقل بين جدة ومكة والمدينة.",
+                "s4-title": "إعاشة صحية",
+                "s4-desc": "وجبات كاملة متنوعة ولذيذة تناسب أذواق الحجاج طوال فترة الإقامة.",
+                "pack-main-title": "باقات مكة والمدينة",
+                "pack-main-desc": "باقات مصممة خصيصاً لراحة قلبك وروحك أثناء أداء النسك.",
+                "unavail-banner": "غير متوفر حالياً خلال شهر رمضان القادم",
+                "badge-eco": "اقتصادي",
+                "p1-title": "اقتصادية",
+                "p1-f1": "مكة: إقامة فندقية مريحة على بعد 600م",
+                "p1-f2": "المدينة: 300م من المسجد النبوي",
+                "p1-f3": "التأشيرة والتوثيق الرسمي",
+                "p1-f4": "نقل جماعي وزيارات مزارات",
+                "p1-f5": "وجبات كاملة متضمنة",
+                "btn-unavailable": "غير متوفر في رمضان",
+                "badge-gold": "الأكثر طلباً",
+                "p2-title": "الذهبية المميزة",
+                "p2-f1": "مكة: فندق 5 نجوم بإطلالة على الحرم",
+                "p2-f2": "المدينة: فندق فاخر صف أول (0م)",
+                "p2-f3": "إصدار سريع للتأشيرة",
+                "p2-f4": "توصيل خاص بالمطار سيارة فاخرة",
+                "p2-f5": "بوفيه مفتوح عالمي يومياً",
+                "badge-vip": "الملكية VIP",
+                "p3-title": "البلاتينية الملكية",
+                "p3-f1": "مكة: جناح فيرمونت / برج الساعة",
+                "p3-f2": "المدينة: غرفة أوبراي التنفيذية الفاخرة",
+                "p3-f3": "خدمة كونسيرج ومرافقة خاصة 24/7",
+                "p3-f4": "أسطول سيارات GMC / سيدان فاخرة",
+                "p3-f5": "جولات مزارات خاصة موسعة",
+                "btn-book": "احجز الباقة",
+                "corp-head": "باقات عمرة الشركات والمؤسسات",
+                "corp-text": "نقدم باقات مخصصة وقابلة للتفاوض للشركات والمؤسسات ومجموعات الموظفين مع تنسيق احترافي.",
+                "corp-btn": "اطلب عرض سعر للشركات",
+                "gather-head": "أماكن التجمع والمؤتمرات",
+                "gather-text": "نوفر قاعات اجتماعات ومؤتمرات وأماكن تجمع خاصة للحجاج والمجموعات في مكة والمدينة.",
+                "gather-btn": "احجز قاعة اجتماعات",
+                "team-main-title": "القيادة التنفيذية",
+                "team-main-desc": "تعرف على الأسماء الموثوقة التي تقود صبر وسفر نحو التميز.",
+                "role-coo": "الرئيس التنفيذي للعمليات (COO)",
+                "role-cfo": "المدير المالي (CFO)",
+                "role-dg": "المدير العام (DG)",
+                "promo-head": "حملات الفيسبوك والرموز الترويجية",
+                "promo-desc": "شارك في حملاتنا الحصرية على الفيسبوك! سيحصل الفائزون على رموز ترويجية معتمدة لخصومات خاصة.",
+                "promo-apply": "تطبيق الكود",
+                "fb-btn-text": "زيارة صفحتنا على فيسبوك للحملات",
+                "contact-main-title": "دعم العملاء المباشر",
+                "contact-main-desc": "تواصل مباشرة مع مسؤولي الدعم المتعددين اللغات أو أرسل استفسارك.",
+                "c1-title": "🗣️ خط العربية، الأوردو والهندية",
+                "c2-title": "🗣️ خط البنغالية، الأوردو والهندية",
+                "c3-title": "🗣️ خط الإنجليزية والبنغالية",
+                "c4-title": "✉️ البريد الإلكتروني الرسمي",
+                "form-name": "اسمك الكامل",
+                "form-phone": "رقم الهاتف / واتساب",
+                "form-pkg": "الخدمة / الباقة المختارة",
+                "form-msg": "تفاصيل الرحلة والرسالة",
+                "form-submit": "إرسال عبر واتساب",
+                "footer-desc": "رفيقك الموثوق للرحلات المباركة وتميز عمرة الشركات والمقامات الروحية في مكة والمدينة."
+            }
+            // For other languages default to robust English translation
+        };
+
+        const langSelect = document.getElementById('lang-select');
+        langSelect.addEventListener('change', function(e) {
+            const lang = e.target.value;
+            const dict = translations[lang] || translations['en'];
+
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (dict[key]) {
+                    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = dict[key];
+                    } else {
+                        el.textContent = dict[key];
+                    }
+                }
+            });
+
+            if (lang === 'ar' || lang === 'ur') {
+                document.body.dir = 'rtl';
+            } else {
+                document.body.dir = 'ltr';
+            }
+        });
+
+        // WhatsApp Form Handler
+        document.getElementById('enquiry-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('fname').value;
+            const phone = document.getElementById('fphone').value;
+            const service = document.getElementById('fservice').value;
+            const msg = document.getElementById('fmsg').value;
+
+            const text = `Assalamu Alaikum — Sabr & Safar Inquiry\n\nName: ${name}\nPhone: ${phone}\nService/Package: ${service}\nDetails: ${msg}`;
+            const url = `https://wa.me/966554519414?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+</html>
